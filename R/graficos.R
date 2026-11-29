@@ -132,7 +132,7 @@ if (sum(xy) >= 3) {
     legend("topleft", bty = "n",
            legend = paste0(hypothesis$metodo[1], ": r = ",
                            formatC(hypothesis$estimador[1], digits = 2, format = "f"),
-                        ", p = ", format_p3(hypothesis$p_value[1])),
+                        ", p < ", format_p3(hypothesis$p_value[1])),
            text.col = "#333333")
   }
   dev.off()
