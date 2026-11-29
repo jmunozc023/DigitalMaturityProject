@@ -31,6 +31,20 @@ Rscript -e 'install.packages(c("psych", "car"), repos="https://cloud.r-project.o
 
 Run the following steps from the repository root.
 
+```mermaid
+flowchart TD
+    A[Microsoft Forms exports] --> B[Python ETL: clean_data.py]
+    B --> C[Clean CSV files]
+    B --> D[Quality reports and data dictionary]
+    C --> E[R analysis: analisis_estadistico.R]
+    E --> F[Tables, figures, and analysis summaries]
+    G[Documentary review data] --> B
+    H[Interview transcripts and coding matrices] -. optional .-> I[Qualitative analysis]
+    C --> J[Mixed-methods triangulation]
+    I --> J
+    J --> F
+```
+
 ### 1. Generate clean data
 
 Place the original exports in `Proyecto_ETL/data/` using the filenames
